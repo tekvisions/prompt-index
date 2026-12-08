@@ -2,7 +2,7 @@
 
 > The Prompt Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-07T22:15:17.413973+00:00
+Snapshot collected: 2026-12-08T20:59:52.023536+00:00
 Current catalog records: 144
 
 ## Sources and interpretation
@@ -30,15 +30,15 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [asgeirtj/system_prompts_leaks](https://prompt.kymatalabs.com/p/asgeirtj-system-prompts-leaks/) — System Prompts
 - [google/elephant-goldfish-model](https://prompt.kymatalabs.com/p/google-elephant-goldfish-model/) — Prompt Packs
 - [linshenkx/prompt-optimizer](https://prompt.kymatalabs.com/p/linshenkx-prompt-optimizer/) — System Prompts
-- [blader/humanizer](https://prompt.kymatalabs.com/p/blader-humanizer/) — Prompt Packs
+- [blader/humanizer](https://prompt.kymatalabs.com/p/blader-humanizer/) — System Prompts
 - [alchaincyf/nuwa-skill](https://prompt.kymatalabs.com/p/alchaincyf-nuwa-skill/) — Prompt Packs
 - [freestylefly/awesome-gpt-image-2](https://prompt.kymatalabs.com/p/freestylefly-awesome-gpt-image-2/) — Image & Multimodal
 - [mlflow/mlflow](https://prompt.kymatalabs.com/p/mlflow-mlflow/) — Optimization & Tooling
 - [comet-ml/opik](https://prompt.kymatalabs.com/p/comet-ml-opik/) — Optimization & Tooling
 - [AI4Finance-Foundation/FinGPT](https://prompt.kymatalabs.com/p/ai4finance-foundation-fingpt/) — Prompt Packs
+- [fengyiqicoder/awesome-fable-5.2](https://prompt.kymatalabs.com/p/fengyiqicoder-awesome-fable-5-2/) — Image & Multimodal
 - [elder-plinius/CL4R1T4S](https://prompt.kymatalabs.com/p/elder-plinius-cl4r1t4s/) — System Prompts
 - [Minglink/dsh-jailbreak-workflow](https://prompt.kymatalabs.com/p/minglink-dsh-jailbreak-workflow/) — Optimization & Tooling
-- [fengyiqicoder/awesome-fable-5.2](https://prompt.kymatalabs.com/p/fengyiqicoder-awesome-fable-5-2/) — Image & Multimodal
 - [x1xhlol/system-prompts-and-models-of-ai-tools](https://prompt.kymatalabs.com/p/x1xhlol-system-prompts-and-models-of-ai-tools/) — System Prompts
 - [dottxt-ai/outlines](https://prompt.kymatalabs.com/p/dottxt-ai-outlines/) — Prompt Packs
 - [Piebald-AI/claude-code-system-prompts](https://prompt.kymatalabs.com/p/piebald-ai-claude-code-system-prompts/) — System Prompts
@@ -48,20 +48,20 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://prompt.kymatalabs.com/p/youmind-openlab-awesome-nano-banana-pro-prompts/) — Image & Multimodal
 - [ZeroLu/awesome-nanobanana-pro](https://prompt.kymatalabs.com/p/zerolu-awesome-nanobanana-pro/) — Guides & Courses
 - [ai-boost/awesome-prompts](https://prompt.kymatalabs.com/p/ai-boost-awesome-prompts/) — Guides & Courses
-- [rockbenben/ChatGPT-Shortcut](https://prompt.kymatalabs.com/p/rockbenben-chatgpt-shortcut/) — System Prompts
 - [YouMind-OpenLab/awesome-gpt-image-2](https://prompt.kymatalabs.com/p/youmind-openlab-awesome-gpt-image-2/) — Image & Multimodal
+- [rockbenben/ChatGPT-Shortcut](https://prompt.kymatalabs.com/p/rockbenben-chatgpt-shortcut/) — Prompt Packs
 - [yihui-dev/awesome-opus5-5-videos](https://prompt.kymatalabs.com/p/yihui-dev-awesome-opus5-5-videos/) — Image & Multimodal
 - [microsoft/promptflow](https://prompt.kymatalabs.com/p/microsoft-promptflow/) — Prompt Packs
 - [gepa-ai/gepa](https://prompt.kymatalabs.com/p/gepa-ai-gepa/) — Optimization & Tooling
 - [promptslab/Awesome-Prompt-Engineering](https://prompt.kymatalabs.com/p/promptslab-awesome-prompt-engineering/) — Optimization & Tooling
 - [elder-plinius/L1B3RT4S](https://prompt.kymatalabs.com/p/elder-plinius-l1b3rt4s/) — Prompt Packs
 - [mufeedvh/code2prompt](https://prompt.kymatalabs.com/p/mufeedvh-code2prompt/) — Prompt Packs
-- [dipakkr/awesome-ai-engineering](https://prompt.kymatalabs.com/p/dipakkr-awesome-ai-engineering/) — System Prompts
 - [LouisShark/chatgpt_system_prompt](https://prompt.kymatalabs.com/p/louisshark-chatgpt-system-prompt/) — System Prompts
-- [LearnPrompt/awesome-seedance](https://prompt.kymatalabs.com/p/learnprompt-awesome-seedance/) — Image & Multimodal
-- [XiaoyeCodes/code-animation-prompts](https://prompt.kymatalabs.com/p/xiaoyecodes-code-animation-prompts/) — Image & Multimodal
-- [thinkingjimmy/Learning-Prompt](https://prompt.kymatalabs.com/p/thinkingjimmy-learning-prompt/) — Guides & Courses
 - [ai-boost/awesome-image-video-prompts](https://prompt.kymatalabs.com/p/ai-boost-awesome-image-video-prompts/) — Image & Multimodal
+- [LearnPrompt/awesome-seedance](https://prompt.kymatalabs.com/p/learnprompt-awesome-seedance/) — Image & Multimodal
+- [dipakkr/awesome-ai-engineering](https://prompt.kymatalabs.com/p/dipakkr-awesome-ai-engineering/) — Optimization & Tooling
+- [thinkingjimmy/Learning-Prompt](https://prompt.kymatalabs.com/p/thinkingjimmy-learning-prompt/) — Guides & Courses
+- [DSXiangLi/DecryptPrompt](https://prompt.kymatalabs.com/p/dsxiangli-decryptprompt/) — Optimization & Tooling
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
