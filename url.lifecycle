@@ -315,6 +315,29 @@
           "blob_sha": "8205f75ad1f5e383e6bf0208d27d0e3bb02fa9b9"
         }
       ]
+    },
+    {
+      "slug": "brightpool-udemy-prompt-engineering-course",
+      "entity": "BrightPool/udemy-prompt-engineering-course",
+      "canonical_url": "https://prompt.kymatalabs.com/p/brightpool-udemy-prompt-engineering-course/",
+      "repository": "https://github.com/BrightPool/udemy-prompt-engineering-course",
+      "summary": "Publisher description of BrightPool/udemy-prompt-engineering-course: Content for the Udemy Prompt Engineering Course. The saved 2026-12-14 catalog classified it under Guides & Courses.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Guides & Courses work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-14T00:17:41.344526+00:00",
+      "reviewed_on": "2026-12-15",
+      "last_successful_source_commit": "fcad73be9585fadbf2f4ba4e0aacc0cf10784cae",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-15 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/BrightPool/udemy-prompt-engineering-course/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "a7d43cc55f0e4a4cc0204b22b3f310abf020711446287aa673d1d948b5edf41b",
+          "blob_sha": "e351c1a9b4b86d2e8616e454f379a5a0f54c3415"
+        }
+      ],
+      "evidence_sha256": "a7d43cc55f0e4a4cc0204b22b3f310abf020711446287aa673d1d948b5edf41b"
     }
   ],
   "retirements": [],
