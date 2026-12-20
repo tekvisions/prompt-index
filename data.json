@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-19T14:48:04.012364+00:00",
+ "generated_at": "2026-12-20T14:57:04.494894+00:00",
  "count": 144,
  "categories": [
   {
    "name": "Optimization & Tooling",
-   "count": 33
-  },
-  {
-   "name": "Prompt Packs",
-   "count": 28
+   "count": 35
   },
   {
    "name": "System Prompts",
-   "count": 25
+   "count": 29
+  },
+  {
+   "name": "Prompt Packs",
+   "count": 24
   },
   {
    "name": "Image & Multimodal",
-   "count": 21
+   "count": 20
   },
   {
    "name": "Guides & Courses",
@@ -24,7 +24,7 @@
   },
   {
    "name": "Collections",
-   "count": 13
+   "count": 12
   },
   {
    "name": "Frameworks",
@@ -39,9 +39,9 @@
    "url": "https://github.com/DietrichGebert/ponytail",
    "owner": "DietrichGebert",
    "owner_avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
-   "stars": 216381,
-   "forks": 12727,
-   "open_issues": 438,
+   "stars": 216999,
+   "forks": 12783,
+   "open_issues": 445,
    "language": "JavaScript",
    "license": "MIT",
    "pushed_at": "2026-12-14T17:44:57Z",
@@ -70,12 +70,12 @@
    "url": "https://github.com/f/prompts.chat",
    "owner": "f",
    "owner_avatar": "https://avatars.githubusercontent.com/u/196477?v=4",
-   "stars": 180363,
-   "forks": 22882,
-   "open_issues": 111,
+   "stars": 180418,
+   "forks": 22886,
+   "open_issues": 115,
    "language": "MDX",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-19T07:05:37Z",
+   "pushed_at": "2026-12-20T07:11:01Z",
    "created_at": "2022-12-05T13:54:13Z",
    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
    "topics": [
@@ -109,9 +109,9 @@
    "url": "https://github.com/JuliusBrussee/caveman",
    "owner": "JuliusBrussee",
    "owner_avatar": "https://avatars.githubusercontent.com/u/104168679?v=4",
-   "stars": 127591,
-   "forks": 7485,
-   "open_issues": 190,
+   "stars": 127782,
+   "forks": 7497,
+   "open_issues": 193,
    "language": "Go",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-16T05:14:27Z",
@@ -140,9 +140,9 @@
    "url": "https://github.com/JuneYaooo/rea-video",
    "owner": "JuneYaooo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/60815510?v=4",
-   "stars": 20320,
-   "forks": 2873,
-   "open_issues": 6,
+   "stars": 20559,
+   "forks": 2900,
+   "open_issues": 7,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-19T02:03:40Z",
@@ -173,18 +173,52 @@
    "rank": 4
   },
   {
+   "name": "humanizer",
+   "full_name": "blader/humanizer",
+   "slug": "blader-humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "owner": "blader",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1672?v=4",
+   "stars": 82737,
+   "forks": 6598,
+   "open_issues": 6,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-19T23:47:48Z",
+   "created_at": "2026-01-18T05:30:15Z",
+   "description": "Agent skill that removes signs of AI-generated writing from text",
+   "topics": [
+    "agent-skills",
+    "ai-humanizer",
+    "ai-writing",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "cursor",
+    "humanize-ai-text",
+    "humanizer",
+    "llm",
+    "prompt-engineering",
+    "writing-tools"
+   ],
+   "category": "Prompt Packs",
+   "momentum": 83,
+   "rank": 5
+  },
+  {
    "name": "headroom",
    "full_name": "headroomlabs-ai/headroom",
    "slug": "headroomlabs-ai-headroom",
    "url": "https://github.com/headroomlabs-ai/headroom",
    "owner": "headroomlabs-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/294291659?v=4",
-   "stars": 82311,
-   "forks": 6533,
-   "open_issues": 393,
+   "stars": 82369,
+   "forks": 6542,
+   "open_issues": 386,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-19T14:44:33Z",
+   "pushed_at": "2026-12-20T05:28:43Z",
    "created_at": "2026-01-07T19:58:51Z",
    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
    "topics": [
@@ -211,40 +245,6 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 83,
-   "rank": 5
-  },
-  {
-   "name": "humanizer",
-   "full_name": "blader/humanizer",
-   "slug": "blader-humanizer",
-   "url": "https://github.com/blader/humanizer",
-   "owner": "blader",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/1672?v=4",
-   "stars": 82398,
-   "forks": 6562,
-   "open_issues": 6,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-13T07:49:04Z",
-   "created_at": "2026-01-18T05:30:15Z",
-   "description": "Agent skill that removes signs of AI-generated writing from text",
-   "topics": [
-    "agent-skills",
-    "ai-humanizer",
-    "ai-writing",
-    "chatgpt",
-    "claude",
-    "claude-code",
-    "codex",
-    "cursor",
-    "humanize-ai-text",
-    "humanizer",
-    "llm",
-    "prompt-engineering",
-    "writing-tools"
-   ],
-   "category": "Prompt Packs",
-   "momentum": 82,
    "rank": 6
   },
   {
@@ -254,12 +254,12 @@
    "url": "https://github.com/asgeirtj/system_prompts_leaks",
    "owner": "asgeirtj",
    "owner_avatar": "https://avatars.githubusercontent.com/u/27446620?v=4",
-   "stars": 74899,
-   "forks": 12212,
+   "stars": 74942,
+   "forks": 12219,
    "open_issues": 22,
-   "language": "JavaScript",
+   "language": "Python",
    "license": "CC0-1.0",
-   "pushed_at": "2026-12-17T17:11:45Z",
+   "pushed_at": "2026-12-20T04:53:42Z",
    "created_at": "2025-05-03T02:43:56Z",
    "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
    "topics": [
@@ -295,12 +295,12 @@
    "url": "https://github.com/linshenkx/prompt-optimizer",
    "owner": "linshenkx",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32978552?v=4",
-   "stars": 43853,
-   "forks": 4908,
+   "stars": 43899,
+   "forks": 4911,
    "open_issues": 1,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-19T14:39:35Z",
+   "pushed_at": "2026-12-20T13:43:13Z",
    "created_at": "2025-02-12T06:06:49Z",
    "description": "An AI prompt optimizer for writing better prompts and getting better AI results.",
    "topics": [
@@ -326,12 +326,12 @@
    "url": "https://github.com/google/elephant-goldfish-model",
    "owner": "google",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
-   "stars": 27623,
-   "forks": 2059,
-   "open_issues": 129,
+   "stars": 27722,
+   "forks": 2066,
+   "open_issues": 135,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-19T01:41:07Z",
+   "pushed_at": "2026-12-20T13:32:47Z",
    "created_at": "2026-09-13T16:31:06Z",
    "description": "Open-source plugin for designing and reviewing software with agents",
    "topics": [
@@ -363,8 +363,8 @@
    "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
    "owner": "yihui-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/26054274?v=4",
-   "stars": 17999,
-   "forks": 1949,
+   "stars": 18031,
+   "forks": 1952,
    "open_issues": 14,
    "language": "",
    "license": "MIT",
@@ -393,8 +393,8 @@
    "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
    "owner": "anthropics",
    "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-   "stars": 40847,
-   "forks": 4591,
+   "stars": 40872,
+   "forks": 4594,
    "open_issues": 75,
    "language": "Jupyter Notebook",
    "license": "",
@@ -407,45 +407,14 @@
    "rank": 11
   },
   {
-   "name": "awesome-gpt-image-2",
-   "full_name": "freestylefly/awesome-gpt-image-2",
-   "slug": "freestylefly-awesome-gpt-image-2",
-   "url": "https://github.com/freestylefly/awesome-gpt-image-2",
-   "owner": "freestylefly",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/43960064?v=4",
-   "stars": 36772,
-   "forks": 3472,
-   "open_issues": 14,
-   "language": "JavaScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-17T00:26:42Z",
-   "created_at": "2026-04-25T09:19:13Z",
-   "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
-   "topics": [
-    "agents",
-    "ai-image-generation",
-    "chatgpt",
-    "dsh-plugin",
-    "gpt-image-2",
-    "image-prompts",
-    "prompt-as-code",
-    "prompt-engineering",
-    "skills",
-    "workflow-automation"
-   ],
-   "category": "Image & Multimodal",
-   "momentum": 79,
-   "rank": 12
-  },
-  {
    "name": "nuwa-skill",
    "full_name": "alchaincyf/nuwa-skill",
    "slug": "alchaincyf-nuwa-skill",
    "url": "https://github.com/alchaincyf/nuwa-skill",
    "owner": "alchaincyf",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
-   "stars": 40782,
-   "forks": 5126,
+   "stars": 40862,
+   "forks": 5130,
    "open_issues": 8,
    "language": "Python",
    "license": "MIT",
@@ -476,6 +445,37 @@
    ],
    "category": "Prompt Packs",
    "momentum": 78,
+   "rank": 12
+  },
+  {
+   "name": "awesome-gpt-image-2",
+   "full_name": "freestylefly/awesome-gpt-image-2",
+   "slug": "freestylefly-awesome-gpt-image-2",
+   "url": "https://github.com/freestylefly/awesome-gpt-image-2",
+   "owner": "freestylefly",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/43960064?v=4",
+   "stars": 36788,
+   "forks": 3477,
+   "open_issues": 14,
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-17T00:26:42Z",
+   "created_at": "2026-04-25T09:19:13Z",
+   "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
+   "topics": [
+    "agents",
+    "ai-image-generation",
+    "chatgpt",
+    "dsh-plugin",
+    "gpt-image-2",
+    "image-prompts",
+    "prompt-as-code",
+    "prompt-engineering",
+    "skills",
+    "workflow-automation"
+   ],
+   "category": "Image & Multimodal",
+   "momentum": 78,
    "rank": 13
   },
   {
@@ -485,12 +485,12 @@
    "url": "https://github.com/mlflow/mlflow",
    "owner": "mlflow",
    "owner_avatar": "https://avatars.githubusercontent.com/u/39938107?v=4",
-   "stars": 29296,
-   "forks": 6761,
-   "open_issues": 1299,
+   "stars": 29302,
+   "forks": 6766,
+   "open_issues": 1290,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-19T14:44:55Z",
+   "pushed_at": "2026-12-20T11:19:17Z",
    "created_at": "2018-06-05T16:05:58Z",
    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
    "topics": [
@@ -526,12 +526,12 @@
    "url": "https://github.com/comet-ml/opik",
    "owner": "comet-ml",
    "owner_avatar": "https://avatars.githubusercontent.com/u/31487821?v=4",
-   "stars": 23663,
-   "forks": 2054,
-   "open_issues": 204,
+   "stars": 23682,
+   "forks": 2061,
+   "open_issues": 224,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-18T21:42:36Z",
+   "pushed_at": "2026-12-20T14:40:02Z",
    "created_at": "2023-05-10T12:57:13Z",
    "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
    "topics": [
@@ -558,9 +558,9 @@
    "url": "https://github.com/AI4Finance-Foundation/FinGPT",
    "owner": "AI4Finance-Foundation",
    "owner_avatar": "https://avatars.githubusercontent.com/u/68813910?v=4",
-   "stars": 21829,
-   "forks": 3090,
-   "open_issues": 50,
+   "stars": 21832,
+   "forks": 3091,
+   "open_issues": 51,
    "language": "Jupyter Notebook",
    "license": "MIT",
    "pushed_at": "2026-12-15T14:22:13Z",
@@ -592,8 +592,8 @@
    "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
    "owner": "Minglink",
    "owner_avatar": "https://avatars.githubusercontent.com/u/108618469?v=4",
-   "stars": 2985,
-   "forks": 846,
+   "stars": 3012,
+   "forks": 848,
    "open_issues": 7,
    "language": "TypeScript",
    "license": "NOASSERTION",
@@ -625,54 +625,13 @@
    "rank": 17
   },
   {
-   "name": "awesome-fable-5.2",
-   "full_name": "fengyiqicoder/awesome-fable-5.2",
-   "slug": "fengyiqicoder-awesome-fable-5-2",
-   "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-   "owner": "fengyiqicoder",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/20851413?v=4",
-   "stars": 2652,
-   "forks": 166,
-   "open_issues": 13,
-   "language": "",
-   "license": "CC0-1.0",
-   "pushed_at": "2026-12-12T01:42:37Z",
-   "created_at": "2026-11-10T13:56:30Z",
-   "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
-   "topics": [
-    "ai-games",
-    "ai-generated",
-    "anthropic",
-    "awesome",
-    "awesome-list",
-    "browser-games",
-    "claude",
-    "claude-ai",
-    "claude-code",
-    "claude-fable",
-    "claude-skills",
-    "creative-coding",
-    "fable-5-2",
-    "generative-ai",
-    "prompts",
-    "showcase",
-    "three-js",
-    "threejs",
-    "vibe-coding",
-    "webgl"
-   ],
-   "category": "Image & Multimodal",
-   "momentum": 75,
-   "rank": 18
-  },
-  {
    "name": "prompt-and-agent-engineering",
    "full_name": "O2eg/prompt-and-agent-engineering",
    "slug": "o2eg-prompt-and-agent-engineering",
    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
    "owner": "O2eg",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25178608?v=4",
-   "stars": 1066,
+   "stars": 1167,
    "forks": 12,
    "open_issues": 1,
    "language": "Python",
@@ -694,7 +653,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 75,
-   "rank": 19
+   "rank": 18
   },
   {
    "name": "CL4R1T4S",
@@ -703,8 +662,8 @@
    "url": "https://github.com/elder-plinius/CL4R1T4S",
    "owner": "elder-plinius",
    "owner_avatar": "https://avatars.githubusercontent.com/u/133052465?v=4",
-   "stars": 54132,
-   "forks": 11243,
+   "stars": 54145,
+   "forks": 11245,
    "open_issues": 122,
    "language": "",
    "license": "AGPL-3.0",
@@ -735,7 +694,7 @@
    ],
    "category": "System Prompts",
    "momentum": 74,
-   "rank": 20
+   "rank": 19
   },
   {
    "name": "prompt-master",
@@ -744,8 +703,8 @@
    "url": "https://github.com/nidhinjs/prompt-master",
    "owner": "nidhinjs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/254035488?v=4",
-   "stars": 17190,
-   "forks": 1957,
+   "stars": 17274,
+   "forks": 1968,
    "open_issues": 39,
    "language": "",
    "license": "MIT",
@@ -760,7 +719,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 74,
-   "rank": 21
+   "rank": 20
   },
   {
    "name": "academic-research-skills-codex",
@@ -769,8 +728,8 @@
    "url": "https://github.com/Imbad0202/academic-research-skills-codex",
    "owner": "Imbad0202",
    "owner_avatar": "https://avatars.githubusercontent.com/u/132531341?v=4",
-   "stars": 15945,
-   "forks": 693,
+   "stars": 15970,
+   "forks": 695,
    "open_issues": 2,
    "language": "Python",
    "license": "NOASSERTION",
@@ -791,7 +750,7 @@
    ],
    "category": "Frameworks",
    "momentum": 74,
-   "rank": 22
+   "rank": 21
   },
   {
    "name": "claude-code-system-prompts",
@@ -800,8 +759,8 @@
    "url": "https://github.com/Piebald-AI/claude-code-system-prompts",
    "owner": "Piebald-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/216247589?v=4",
-   "stars": 13358,
-   "forks": 2046,
+   "stars": 13363,
+   "forks": 2045,
    "open_issues": 8,
    "language": "JavaScript",
    "license": "MIT",
@@ -815,7 +774,7 @@
    ],
    "category": "System Prompts",
    "momentum": 74,
-   "rank": 23
+   "rank": 22
   },
   {
    "name": "awesome-chatgpt-zh",
@@ -824,12 +783,12 @@
    "url": "https://github.com/EmbraceAGI/awesome-chatgpt-zh",
    "owner": "EmbraceAGI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/132356036?v=4",
-   "stars": 11959,
-   "forks": 1139,
-   "open_issues": 37,
+   "stars": 11964,
+   "forks": 1140,
+   "open_issues": 41,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-19T01:23:15Z",
+   "pushed_at": "2026-12-20T01:21:40Z",
    "created_at": "2023-03-21T02:16:34Z",
    "description": "ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up! 🚀",
    "topics": [
@@ -855,7 +814,7 @@
    ],
    "category": "Collections",
    "momentum": 74,
-   "rank": 24
+   "rank": 23
   },
   {
    "name": "loop-engineering",
@@ -864,12 +823,12 @@
    "url": "https://github.com/cobusgreyling/loop-engineering",
    "owner": "cobusgreyling",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7868717?v=4",
-   "stars": 11940,
-   "forks": 1593,
-   "open_issues": 61,
+   "stars": 11945,
+   "forks": 1594,
+   "open_issues": 59,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-19T02:21:25Z",
+   "pushed_at": "2026-12-20T02:22:35Z",
    "created_at": "2026-06-09T06:28:20Z",
    "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost.",
    "topics": [
@@ -893,6 +852,47 @@
    ],
    "category": "Frameworks",
    "momentum": 74,
+   "rank": 24
+  },
+  {
+   "name": "awesome-fable-5.2",
+   "full_name": "fengyiqicoder/awesome-fable-5.2",
+   "slug": "fengyiqicoder-awesome-fable-5-2",
+   "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+   "owner": "fengyiqicoder",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/20851413?v=4",
+   "stars": 2656,
+   "forks": 166,
+   "open_issues": 13,
+   "language": "",
+   "license": "CC0-1.0",
+   "pushed_at": "2026-12-12T01:42:37Z",
+   "created_at": "2026-11-10T13:56:30Z",
+   "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
+   "topics": [
+    "ai-games",
+    "ai-generated",
+    "anthropic",
+    "awesome",
+    "awesome-list",
+    "browser-games",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "claude-fable",
+    "claude-skills",
+    "creative-coding",
+    "fable-5-2",
+    "generative-ai",
+    "prompts",
+    "showcase",
+    "three-js",
+    "threejs",
+    "vibe-coding",
+    "webgl"
+   ],
+   "category": "Image & Multimodal",
+   "momentum": 74,
    "rank": 25
   },
   {
@@ -902,8 +902,8 @@
    "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
    "owner": "x1xhlol",
    "owner_avatar": "https://avatars.githubusercontent.com/u/185671340?v=4",
-   "stars": 145229,
-   "forks": 34548,
+   "stars": 145241,
+   "forks": 34541,
    "open_issues": 157,
    "language": "",
    "license": "GPL-3.0",
@@ -943,12 +943,12 @@
    "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
    "owner": "ZeroLu",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7347148?v=4",
-   "stars": 10491,
+   "stars": 10499,
    "forks": 883,
    "open_issues": 20,
    "language": "",
    "license": "MIT",
-   "pushed_at": "2026-12-19T03:14:57Z",
+   "pushed_at": "2026-12-20T02:57:24Z",
    "created_at": "2025-11-10T13:51:03Z",
    "description": "🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model.",
    "topics": [
@@ -972,12 +972,12 @@
    "url": "https://github.com/ai-boost/awesome-prompts",
    "owner": "ai-boost",
    "owner_avatar": "https://avatars.githubusercontent.com/u/70333750?v=4",
-   "stars": 9495,
-   "forks": 938,
-   "open_issues": 0,
+   "stars": 9503,
+   "forks": 941,
+   "open_issues": 2,
    "language": "Python",
    "license": "GPL-3.0",
-   "pushed_at": "2026-12-19T08:36:51Z",
+   "pushed_at": "2026-12-20T08:34:57Z",
    "created_at": "2024-01-19T15:15:10Z",
    "description": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
    "topics": [
@@ -1002,9 +1002,9 @@
    "url": "https://github.com/dottxt-ai/outlines",
    "owner": "dottxt-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/142257755?v=4",
-   "stars": 16060,
-   "forks": 933,
-   "open_issues": 225,
+   "stars": 16063,
+   "forks": 935,
+   "open_issues": 227,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-01T20:01:07Z",
@@ -1031,7 +1031,7 @@
    "url": "https://github.com/rockbenben/ChatGPT-Shortcut",
    "owner": "rockbenben",
    "owner_avatar": "https://avatars.githubusercontent.com/u/28252913?v=4",
-   "stars": 9051,
+   "stars": 9056,
    "forks": 981,
    "open_issues": 0,
    "language": "TypeScript",
@@ -1072,7 +1072,7 @@
    "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
    "owner": "YouMind-OpenLab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/245655810?v=4",
-   "stars": 14108,
+   "stars": 14116,
    "forks": 1479,
    "open_issues": 2,
    "language": "TypeScript",
@@ -1109,9 +1109,9 @@
    "url": "https://github.com/gepa-ai/gepa",
    "owner": "gepa-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/224673167?v=4",
-   "stars": 7901,
-   "forks": 672,
-   "open_issues": 209,
+   "stars": 7905,
+   "forks": 674,
+   "open_issues": 210,
    "language": "Jupyter Notebook",
    "license": "MIT",
    "pushed_at": "2026-12-14T12:45:03Z",
@@ -1148,8 +1148,8 @@
    "url": "https://github.com/mufeedvh/code2prompt",
    "owner": "mufeedvh",
    "owner_avatar": "https://avatars.githubusercontent.com/u/26198477?v=4",
-   "stars": 7793,
-   "forks": 460,
+   "stars": 7794,
+   "forks": 459,
    "open_issues": 28,
    "language": "Rust",
    "license": "MIT",
@@ -1171,7 +1171,7 @@
     "prompt-toolkit",
     "rust"
    ],
-   "category": "Prompt Packs",
+   "category": "System Prompts",
    "momentum": 71,
    "rank": 33
   },
@@ -1182,12 +1182,12 @@
    "url": "https://github.com/promptslab/Awesome-Prompt-Engineering",
    "owner": "promptslab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/120981762?v=4",
-   "stars": 6492,
-   "forks": 828,
-   "open_issues": 166,
+   "stars": 6493,
+   "forks": 829,
+   "open_issues": 167,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-19T11:47:50Z",
+   "pushed_at": "2026-12-20T11:54:44Z",
    "created_at": "2023-02-09T18:22:52Z",
    "description": "This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc",
    "topics": [
@@ -1216,13 +1216,42 @@
    "rank": 34
   },
   {
+   "name": "promptflow",
+   "full_name": "microsoft/promptflow",
+   "slug": "microsoft-promptflow",
+   "url": "https://github.com/microsoft/promptflow",
+   "owner": "microsoft",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+   "stars": 11296,
+   "forks": 1125,
+   "open_issues": 69,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-11-22T21:33:23Z",
+   "created_at": "2023-06-30T06:03:06Z",
+   "description": "Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.",
+   "topics": [
+    "ai",
+    "ai-application-development",
+    "ai-applications",
+    "chatgpt",
+    "gpt",
+    "llm",
+    "prompt",
+    "prompt-engineering"
+   ],
+   "category": "Prompt Packs",
+   "momentum": 69,
+   "rank": 35
+  },
+  {
    "name": "awesome-gpt-image-2",
    "full_name": "YouMind-OpenLab/awesome-gpt-image-2",
    "slug": "youmind-openlab-awesome-gpt-image-2",
    "url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
    "owner": "YouMind-OpenLab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/245655810?v=4",
-   "stars": 10397,
+   "stars": 10398,
    "forks": 907,
    "open_issues": 4,
    "language": "TypeScript",
@@ -1249,35 +1278,6 @@
     "text-rendering"
    ],
    "category": "Image & Multimodal",
-   "momentum": 70,
-   "rank": 35
-  },
-  {
-   "name": "promptflow",
-   "full_name": "microsoft/promptflow",
-   "slug": "microsoft-promptflow",
-   "url": "https://github.com/microsoft/promptflow",
-   "owner": "microsoft",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 11295,
-   "forks": 1125,
-   "open_issues": 69,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-22T21:33:23Z",
-   "created_at": "2023-06-30T06:03:06Z",
-   "description": "Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.",
-   "topics": [
-    "ai",
-    "ai-application-development",
-    "ai-applications",
-    "chatgpt",
-    "gpt",
-    "llm",
-    "prompt",
-    "prompt-engineering"
-   ],
-   "category": "Prompt Packs",
    "momentum": 69,
    "rank": 36
   },
@@ -1288,9 +1288,9 @@
    "url": "https://github.com/langgptai/awesome-claude-prompts",
    "owner": "langgptai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/165652569?v=4",
-   "stars": 5634,
-   "forks": 665,
-   "open_issues": 3,
+   "stars": 5633,
+   "forks": 666,
+   "open_issues": 4,
    "language": "",
    "license": "",
    "pushed_at": "2026-12-11T04:07:24Z",
@@ -1319,39 +1319,13 @@
    "rank": 37
   },
   {
-   "name": "AlphaCodium",
-   "full_name": "Codium-ai/AlphaCodium",
-   "slug": "codium-ai-alphacodium",
-   "url": "https://github.com/Codium-ai/AlphaCodium",
-   "owner": "Codium-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/108689340?v=4",
-   "stars": 3969,
-   "forks": 296,
-   "open_issues": 19,
-   "language": "Python",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-12-16T22:50:25Z",
-   "created_at": "2024-01-14T15:17:18Z",
-   "description": "Official implementation for the paper: \"Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering\"\"",
-   "topics": [
-    "broader-impacts",
-    "code-generation",
-    "flow-engineering",
-    "paper-implementations",
-    "state-of-the-art"
-   ],
-   "category": "Guides & Courses",
-   "momentum": 69,
-   "rank": 38
-  },
-  {
    "name": "L1B3RT4S",
    "full_name": "elder-plinius/L1B3RT4S",
    "slug": "elder-plinius-l1b3rt4s",
    "url": "https://github.com/elder-plinius/L1B3RT4S",
    "owner": "elder-plinius",
    "owner_avatar": "https://avatars.githubusercontent.com/u/133052465?v=4",
-   "stars": 23873,
+   "stars": 23884,
    "forks": 2940,
    "open_issues": 77,
    "language": "",
@@ -1380,6 +1354,32 @@
    ],
    "category": "Prompt Packs",
    "momentum": 68,
+   "rank": 38
+  },
+  {
+   "name": "AlphaCodium",
+   "full_name": "Codium-ai/AlphaCodium",
+   "slug": "codium-ai-alphacodium",
+   "url": "https://github.com/Codium-ai/AlphaCodium",
+   "owner": "Codium-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/108689340?v=4",
+   "stars": 3969,
+   "forks": 296,
+   "open_issues": 19,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-16T22:50:25Z",
+   "created_at": "2024-01-14T15:17:18Z",
+   "description": "Official implementation for the paper: \"Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering\"\"",
+   "topics": [
+    "broader-impacts",
+    "code-generation",
+    "flow-engineering",
+    "paper-implementations",
+    "state-of-the-art"
+   ],
+   "category": "Guides & Courses",
+   "momentum": 68,
    "rank": 39
   },
   {
@@ -1389,9 +1389,9 @@
    "url": "https://github.com/ai-boost/awesome-image-video-prompts",
    "owner": "ai-boost",
    "owner_avatar": "https://avatars.githubusercontent.com/u/70333750?v=4",
-   "stars": 3720,
-   "forks": 270,
-   "open_issues": 4,
+   "stars": 3728,
+   "forks": 271,
+   "open_issues": 5,
    "language": "Python",
    "license": "GPL-3.0",
    "pushed_at": "2026-12-15T20:49:32Z",
@@ -1430,7 +1430,7 @@
    "url": "https://github.com/DSXiangLi/DecryptPrompt",
    "owner": "DSXiangLi",
    "owner_avatar": "https://avatars.githubusercontent.com/u/37739462?v=4",
-   "stars": 3451,
+   "stars": 3452,
    "forks": 331,
    "open_issues": 6,
    "language": "",
@@ -1465,12 +1465,12 @@
    "url": "https://github.com/ZeroLu/awesome-seedance",
    "owner": "ZeroLu",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7347148?v=4",
-   "stars": 2929,
-   "forks": 328,
+   "stars": 2932,
+   "forks": 329,
    "open_issues": 22,
    "language": "Shell",
    "license": "MIT",
-   "pushed_at": "2026-12-19T12:09:23Z",
+   "pushed_at": "2026-12-20T12:09:41Z",
    "created_at": "2026-02-10T03:17:40Z",
    "description": "The ultimate collection of high-fidelity Seedance 2.0 prompts and Seedance AI resources. Discover Seedance 2.0 how to use for cinematic film, anime, UGC, social media, meme and advertising. Includes Seedance API guides and advanced video generation workflows.",
    "topics": [
@@ -1496,12 +1496,12 @@
    "url": "https://github.com/LearnPrompt/awesome-seedance",
    "owner": "LearnPrompt",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131418633?v=4",
-   "stars": 2879,
+   "stars": 2883,
    "forks": 418,
    "open_issues": 0,
    "language": "JavaScript",
    "license": "MIT",
-   "pushed_at": "2026-12-19T06:40:05Z",
+   "pushed_at": "2026-12-20T06:48:04Z",
    "created_at": "2026-08-26T16:23:56Z",
    "description": "🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語.",
    "topics": [
@@ -1537,8 +1537,8 @@
    "url": "https://github.com/LearnPrompt/LearnPrompt",
    "owner": "LearnPrompt",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131418633?v=4",
-   "stars": 2802,
-   "forks": 239,
+   "stars": 2804,
+   "forks": 240,
    "open_issues": 1,
    "language": "MDX",
    "license": "NOASSERTION",
@@ -1578,7 +1578,7 @@
    "open_issues": 5,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-19T04:38:04Z",
+   "pushed_at": "2026-12-20T04:26:44Z",
    "created_at": "2026-04-07T02:50:46Z",
    "description": "A curated collection of the best GPT Image 2 and GPT Image 2.5 prompts and examples. The prompts come from top creators on X.",
    "topics": [
@@ -1601,9 +1601,9 @@
    "url": "https://github.com/dipakkr/awesome-ai-engineering",
    "owner": "dipakkr",
    "owner_avatar": "https://avatars.githubusercontent.com/u/17788569?v=4",
-   "stars": 22741,
-   "forks": 4909,
-   "open_issues": 104,
+   "stars": 22742,
+   "forks": 4915,
+   "open_issues": 109,
    "language": "",
    "license": "MIT",
    "pushed_at": "2026-10-21T16:19:25Z",
@@ -1641,7 +1641,7 @@
    "url": "https://github.com/LouisShark/chatgpt_system_prompt",
    "owner": "LouisShark",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18005609?v=4",
-   "stars": 10893,
+   "stars": 10895,
    "forks": 1450,
    "open_issues": 1,
    "language": "HTML",
@@ -1657,30 +1657,6 @@
    "category": "System Prompts",
    "momentum": 66,
    "rank": 47
-  },
-  {
-   "name": "Learning-Prompt",
-   "full_name": "thinkingjimmy/Learning-Prompt",
-   "slug": "thinkingjimmy-learning-prompt",
-   "url": "https://github.com/thinkingjimmy/Learning-Prompt",
-   "owner": "thinkingjimmy",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/37492595?v=4",
-   "stars": 5303,
-   "forks": 390,
-   "open_issues": 16,
-   "language": "CSS",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-11-23T00:49:50Z",
-   "created_at": "2023-03-06T09:39:35Z",
-   "description": "Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!",
-   "topics": [
-    "prompt",
-    "prompt-engineering",
-    "prompt-toolkit"
-   ],
-   "category": "Guides & Courses",
-   "momentum": 66,
-   "rank": 48
   },
   {
    "name": "banana-prompt-quicker",
@@ -1704,7 +1680,7 @@
    ],
    "category": "Image & Multimodal",
    "momentum": 66,
-   "rank": 49
+   "rank": 48
   },
   {
    "name": "prompt-in-context-learning",
@@ -1718,7 +1694,7 @@
    "open_issues": 4,
    "language": "Jupyter Notebook",
    "license": "MIT",
-   "pushed_at": "2026-12-19T01:00:04Z",
+   "pushed_at": "2026-12-20T01:00:04Z",
    "created_at": "2023-03-08T08:47:29Z",
    "description": "Awesome resources for in-context learning and prompt engineering: Mastery of the LLMs such as ChatGPT, GPT-3, and FlanT5, with up-to-date and cutting-edge updates.",
    "topics": [
@@ -1740,7 +1716,7 @@
    ],
    "category": "System Prompts",
    "momentum": 66,
-   "rank": 50
+   "rank": 49
   },
   {
    "name": "code-animation-prompts",
@@ -1749,8 +1725,8 @@
    "url": "https://github.com/XiaoyeCodes/code-animation-prompts",
    "owner": "XiaoyeCodes",
    "owner_avatar": "https://avatars.githubusercontent.com/u/258454528?v=4",
-   "stars": 2125,
-   "forks": 385,
+   "stars": 2140,
+   "forks": 386,
    "open_issues": 0,
    "language": "HTML",
    "license": "NOASSERTION",
@@ -1768,7 +1744,72 @@
    ],
    "category": "Image & Multimodal",
    "momentum": 66,
+   "rank": 50
+  },
+  {
+   "name": "0security",
+   "full_name": "0sec-labs/0security",
+   "slug": "0sec-labs-0security",
+   "url": "https://github.com/0sec-labs/0security",
+   "owner": "0sec-labs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/274613126?v=4",
+   "stars": 2003,
+   "forks": 307,
+   "open_issues": 61,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-20T14:38:36Z",
+   "created_at": "2026-08-19T07:54:37Z",
+   "description": "Open-source testing, prompt optimization and security for code, AI applications and agents.",
+   "topics": [
+    "agent-security",
+    "ai-agents",
+    "ai-security",
+    "ai-testing",
+    "application-security",
+    "binary-analysis",
+    "code-review",
+    "developer-tools",
+    "llm-evaluation",
+    "llm-security",
+    "llm-testing",
+    "mcp",
+    "penetration-testing",
+    "prompt-injection",
+    "prompt-optimization",
+    "regression-testing",
+    "sbom",
+    "security-research",
+    "vulnerability-detection",
+    "vulnerability-scanner"
+   ],
+   "category": "Optimization & Tooling",
+   "momentum": 66,
    "rank": 51
+  },
+  {
+   "name": "Learning-Prompt",
+   "full_name": "thinkingjimmy/Learning-Prompt",
+   "slug": "thinkingjimmy-learning-prompt",
+   "url": "https://github.com/thinkingjimmy/Learning-Prompt",
+   "owner": "thinkingjimmy",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/37492595?v=4",
+   "stars": 5303,
+   "forks": 390,
+   "open_issues": 16,
+   "language": "CSS",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-11-23T00:49:50Z",
+   "created_at": "2023-03-06T09:39:35Z",
+   "description": "Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!",
+   "topics": [
+    "prompt",
+    "prompt-engineering",
+    "prompt-toolkit"
+   ],
+   "category": "Guides & Courses",
+   "momentum": 65,
+   "rank": 52
   },
   {
    "name": "ChainForge",
@@ -1777,7 +1818,7 @@
    "url": "https://github.com/ianarawjo/ChainForge",
    "owner": "ianarawjo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/5251713?v=4",
-   "stars": 3051,
+   "stars": 3052,
    "forks": 264,
    "open_issues": 76,
    "language": "TypeScript",
@@ -1795,7 +1836,89 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 65,
-   "rank": 52
+   "rank": 53
+  },
+  {
+   "name": "ragbits",
+   "full_name": "deepsense-ai/ragbits",
+   "slug": "deepsense-ai-ragbits",
+   "url": "https://github.com/deepsense-ai/ragbits",
+   "owner": "deepsense-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/14294751?v=4",
+   "stars": 1680,
+   "forks": 146,
+   "open_issues": 39,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-20T02:18:10Z",
+   "created_at": "2024-09-02T10:00:49Z",
+   "description": "Building blocks for rapid development of GenAI applications",
+   "topics": [
+    "agents",
+    "document-search",
+    "evaluation",
+    "guardrails",
+    "llms",
+    "optimization",
+    "prompts",
+    "rag",
+    "vector-stores"
+   ],
+   "category": "Optimization & Tooling",
+   "momentum": 65,
+   "rank": 54
+  },
+  {
+   "name": "pdd",
+   "full_name": "promptdriven/pdd",
+   "slug": "promptdriven-pdd",
+   "url": "https://github.com/promptdriven/pdd",
+   "owner": "promptdriven",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/181530267?v=4",
+   "stars": 1618,
+   "forks": 86,
+   "open_issues": 72,
+   "language": "Markdown",
+   "license": "MIT",
+   "pushed_at": "2026-12-20T03:19:14Z",
+   "created_at": "2025-05-22T17:52:24Z",
+   "description": "Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
+   "topics": [
+    "ai",
+    "cli",
+    "code",
+    "developer-tools",
+    "development",
+    "methodology",
+    "prompt",
+    "prompt-engineering",
+    "prompt-toolkit",
+    "prompts",
+    "prompts-template"
+   ],
+   "category": "Prompt Packs",
+   "momentum": 65,
+   "rank": 55
+  },
+  {
+   "name": "WorkBuddy-Prompt-Patcher",
+   "full_name": "uernamezzj/WorkBuddy-Prompt-Patcher",
+   "slug": "uernamezzj-workbuddy-prompt-patcher",
+   "url": "https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher",
+   "owner": "uernamezzj",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/120768892?v=4",
+   "stars": 1555,
+   "forks": 400,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "",
+   "pushed_at": "2026-12-18T17:45:19Z",
+   "created_at": "2026-07-23T11:39:33Z",
+   "description": "WorkBuddy desktop client system prompt backup/patching/customization tool",
+   "topics": [],
+   "category": "System Prompts",
+   "momentum": 65,
+   "rank": 56
   },
   {
    "name": "tweakcc",
@@ -1804,7 +1927,7 @@
    "url": "https://github.com/Piebald-AI/tweakcc",
    "owner": "Piebald-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/216247589?v=4",
-   "stars": 2645,
+   "stars": 2644,
    "forks": 217,
    "open_issues": 27,
    "language": "TypeScript",
@@ -1835,90 +1958,8 @@
     "tweak"
    ],
    "category": "System Prompts",
-   "momentum": 65,
-   "rank": 53
-  },
-  {
-   "name": "ragbits",
-   "full_name": "deepsense-ai/ragbits",
-   "slug": "deepsense-ai-ragbits",
-   "url": "https://github.com/deepsense-ai/ragbits",
-   "owner": "deepsense-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/14294751?v=4",
-   "stars": 1680,
-   "forks": 146,
-   "open_issues": 60,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-18T17:10:49Z",
-   "created_at": "2024-09-02T10:00:49Z",
-   "description": "Building blocks for rapid development of GenAI applications",
-   "topics": [
-    "agents",
-    "document-search",
-    "evaluation",
-    "guardrails",
-    "llms",
-    "optimization",
-    "prompts",
-    "rag",
-    "vector-stores"
-   ],
-   "category": "Optimization & Tooling",
-   "momentum": 65,
-   "rank": 54
-  },
-  {
-   "name": "pdd",
-   "full_name": "promptdriven/pdd",
-   "slug": "promptdriven-pdd",
-   "url": "https://github.com/promptdriven/pdd",
-   "owner": "promptdriven",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/181530267?v=4",
-   "stars": 1606,
-   "forks": 86,
-   "open_issues": 60,
-   "language": "Markdown",
-   "license": "MIT",
-   "pushed_at": "2026-12-19T06:59:04Z",
-   "created_at": "2025-05-22T17:52:24Z",
-   "description": "Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
-   "topics": [
-    "ai",
-    "cli",
-    "code",
-    "developer-tools",
-    "development",
-    "methodology",
-    "prompt",
-    "prompt-engineering",
-    "prompt-toolkit",
-    "prompts",
-    "prompts-template"
-   ],
-   "category": "Prompt Packs",
-   "momentum": 65,
-   "rank": 55
-  },
-  {
-   "name": "WorkBuddy-Prompt-Patcher",
-   "full_name": "uernamezzj/WorkBuddy-Prompt-Patcher",
-   "slug": "uernamezzj-workbuddy-prompt-patcher",
-   "url": "https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher",
-   "owner": "uernamezzj",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/120768892?v=4",
-   "stars": 1525,
-   "forks": 398,
-   "open_issues": 4,
-   "language": "Python",
-   "license": "",
-   "pushed_at": "2026-12-18T17:45:19Z",
-   "created_at": "2026-07-23T11:39:33Z",
-   "description": "WorkBuddy desktop client system prompt backup/patching/customization tool",
-   "topics": [],
-   "category": "System Prompts",
-   "momentum": 65,
-   "rank": 56
+   "momentum": 64,
+   "rank": 57
   },
   {
    "name": "ComfyUI-Prompt-Assistant",
@@ -1927,7 +1968,7 @@
    "url": "https://github.com/yawiii/ComfyUI-Prompt-Assistant",
    "owner": "yawiii",
    "owner_avatar": "https://avatars.githubusercontent.com/u/82788731?v=4",
-   "stars": 2620,
+   "stars": 2625,
    "forks": 151,
    "open_issues": 31,
    "language": "JavaScript",
@@ -1944,7 +1985,7 @@
    ],
    "category": "Image & Multimodal",
    "momentum": 64,
-   "rank": 57
+   "rank": 58
   },
   {
    "name": "Prompt_Engineering",
@@ -1953,8 +1994,8 @@
    "url": "https://github.com/NirDiamant/Prompt_Engineering",
    "owner": "NirDiamant",
    "owner_avatar": "https://avatars.githubusercontent.com/u/28316913?v=4",
-   "stars": 7957,
-   "forks": 1038,
+   "stars": 7958,
+   "forks": 1037,
    "open_issues": 3,
    "language": "Jupyter Notebook",
    "license": "NOASSERTION",
@@ -1983,7 +2024,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 63,
-   "rank": 58
+   "rank": 59
   },
   {
    "name": "awesome-seedance-2-prompts",
@@ -2014,47 +2055,6 @@
    ],
    "category": "Guides & Courses",
    "momentum": 63,
-   "rank": 59
-  },
-  {
-   "name": "zhangxuefeng-skill",
-   "full_name": "alchaincyf/zhangxuefeng-skill",
-   "slug": "alchaincyf-zhangxuefeng-skill",
-   "url": "https://github.com/alchaincyf/zhangxuefeng-skill",
-   "owner": "alchaincyf",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
-   "stars": 10916,
-   "forks": 2695,
-   "open_issues": 0,
-   "language": "",
-   "license": "MIT",
-   "pushed_at": "2026-10-13T06:56:37Z",
-   "created_at": "2026-04-05T11:37:18Z",
-   "description": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
-   "topics": [
-    "agent-skills",
-    "career-planning",
-    "claude-code",
-    "claude-code-skills",
-    "claude-skills",
-    "codex",
-    "cursor",
-    "decision-making",
-    "education",
-    "gaokao",
-    "gemini-cli",
-    "hermes-agent",
-    "huashu-skills",
-    "mental-models",
-    "nuwa-skill",
-    "openclaw",
-    "opencode",
-    "persona",
-    "prompt-engineering",
-    "skills"
-   ],
-   "category": "Prompt Packs",
-   "momentum": 62,
    "rank": 60
   },
   {
@@ -2064,8 +2064,8 @@
    "url": "https://github.com/LunarXuan/image-prompt-reverse",
    "owner": "LunarXuan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/297039733?v=4",
-   "stars": 1549,
-   "forks": 156,
+   "stars": 1557,
+   "forks": 157,
    "open_issues": 2,
    "language": "",
    "license": "GPL-3.0",
@@ -2149,13 +2149,91 @@
    "rank": 63
   },
   {
+   "name": "awesome-nanobananapro-prompts",
+   "full_name": "xianyu110/awesome-nanobananapro-prompts",
+   "slug": "xianyu110-awesome-nanobananapro-prompts",
+   "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
+   "owner": "xianyu110",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/53889513?v=4",
+   "stars": 823,
+   "forks": 97,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-20T07:04:40Z",
+   "created_at": "2025-11-21T10:07:56Z",
+   "description": "Nano Banana Pro (Gemini 3 Pro Image) 全网最全提示词 908+ 案例，附效果图与在线图库 | Best Nano Banana Pro prompts with images",
+   "topics": [
+    "ai-image",
+    "ai-image-generation",
+    "awesome",
+    "awesome-list",
+    "gemini",
+    "gemini-3",
+    "gemini-3-pro-image",
+    "gpt-image-2",
+    "image-generation",
+    "nano-banana",
+    "nano-banana-pro",
+    "nanobanana",
+    "nanobananapro",
+    "prompt-engineering",
+    "prompts",
+    "text-to-image"
+   ],
+   "category": "Image & Multimodal",
+   "momentum": 62,
+   "rank": 64
+  },
+  {
+   "name": "zhangxuefeng-skill",
+   "full_name": "alchaincyf/zhangxuefeng-skill",
+   "slug": "alchaincyf-zhangxuefeng-skill",
+   "url": "https://github.com/alchaincyf/zhangxuefeng-skill",
+   "owner": "alchaincyf",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
+   "stars": 10918,
+   "forks": 2695,
+   "open_issues": 0,
+   "language": "",
+   "license": "MIT",
+   "pushed_at": "2026-10-13T06:56:37Z",
+   "created_at": "2026-04-05T11:37:18Z",
+   "description": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
+   "topics": [
+    "agent-skills",
+    "career-planning",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "decision-making",
+    "education",
+    "gaokao",
+    "gemini-cli",
+    "hermes-agent",
+    "huashu-skills",
+    "mental-models",
+    "nuwa-skill",
+    "openclaw",
+    "opencode",
+    "persona",
+    "prompt-engineering",
+    "skills"
+   ],
+   "category": "Prompt Packs",
+   "momentum": 61,
+   "rank": 65
+  },
+  {
    "name": "OpenPromptStudio",
    "full_name": "Moonvy/OpenPromptStudio",
    "slug": "moonvy-openpromptstudio",
    "url": "https://github.com/Moonvy/OpenPromptStudio",
    "owner": "Moonvy",
    "owner_avatar": "https://avatars.githubusercontent.com/u/76830444?v=4",
-   "stars": 6754,
+   "stars": 6757,
    "forks": 745,
    "open_issues": 81,
    "language": "Vue",
@@ -2171,7 +2249,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 61,
-   "rank": 64
+   "rank": 66
   },
   {
    "name": "llm-master",
@@ -2180,7 +2258,7 @@
    "url": "https://github.com/youngyangyang04/llm-master",
    "owner": "youngyangyang04",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8636020?v=4",
-   "stars": 1919,
+   "stars": 1921,
    "forks": 203,
    "open_issues": 7,
    "language": "",
@@ -2198,7 +2276,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 61,
-   "rank": 65
+   "rank": 67
   },
   {
    "name": "phistory",
@@ -2212,38 +2290,13 @@
    "open_issues": 10,
    "language": "Python",
    "license": "",
-   "pushed_at": "2026-12-19T14:34:39Z",
+   "pushed_at": "2026-12-20T13:43:23Z",
    "created_at": "2026-05-21T17:08:21Z",
    "description": "Phistory automatically archives versioned system prompt snapshots from agent CLIs like Claude Code, Codex, OpenClaw, and Hermes.",
    "topics": [],
    "category": "System Prompts",
    "momentum": 61,
-   "rank": 66
-  },
-  {
-   "name": "leaked-system-prompts",
-   "full_name": "jujumilk3/leaked-system-prompts",
-   "slug": "jujumilk3-leaked-system-prompts",
-   "url": "https://github.com/jujumilk3/leaked-system-prompts",
-   "owner": "jujumilk3",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/41659814?v=4",
-   "stars": 15050,
-   "forks": 2101,
-   "open_issues": 42,
-   "language": "",
-   "license": "",
-   "pushed_at": "2026-09-23T04:54:55Z",
-   "created_at": "2023-05-16T02:09:06Z",
-   "description": "Collection of leaked system prompts",
-   "topics": [
-    "ai",
-    "document",
-    "llm",
-    "prompt"
-   ],
-   "category": "System Prompts",
-   "momentum": 60,
-   "rank": 67
+   "rank": 68
   },
   {
    "name": "vibe-coding-toolkit",
@@ -2252,7 +2305,7 @@
    "url": "https://github.com/soumatheusgomes/vibe-coding-toolkit",
    "owner": "soumatheusgomes",
    "owner_avatar": "https://avatars.githubusercontent.com/u/11700039?v=4",
-   "stars": 2692,
+   "stars": 2694,
    "forks": 431,
    "open_issues": 6,
    "language": "JavaScript",
@@ -2270,7 +2323,7 @@
    ],
    "category": "Frameworks",
    "momentum": 60,
-   "rank": 68
+   "rank": 69
   },
   {
    "name": "openlumara",
@@ -2284,48 +2337,38 @@
    "open_issues": 57,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-07T20:04:30Z",
+   "pushed_at": "2026-12-20T13:30:09Z",
    "created_at": "2026-02-27T11:26:28Z",
    "description": "handwritten harness for AI, not vibecoded, everything is a module/plugin, tailor made for use with local models, tiny system prompt (around 1k by default), support for exclusive llamacpp features, strong security, strict zero-trust-in-the-ai policy (the code hard limits the ai, no amount of prompt engineering will bypass it)",
    "topics": [],
    "category": "System Prompts",
-   "momentum": 58,
-   "rank": 69
+   "momentum": 60,
+   "rank": 70
   },
   {
-   "name": "LangGPT",
-   "full_name": "langgptai/LangGPT",
-   "slug": "langgptai-langgpt",
-   "url": "https://github.com/langgptai/LangGPT",
-   "owner": "langgptai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/165652569?v=4",
-   "stars": 12804,
-   "forks": 960,
-   "open_issues": 0,
-   "language": "Jupyter Notebook",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-09-11T02:11:09Z",
-   "created_at": "2023-05-06T13:49:43Z",
-   "description": "LangGPT: Empowering everyone to become a prompt expert! 🚀  📌 结构化提示词（Structured Prompt）提出者 📌 元提示词（Meta-Prompt）发起者   📌 最流行的提示词落地范式 | Language of GPT  The pioneering framework for structured & meta-prompt design 10,000+ ⭐ | Battle-tested by thousands of users worldwide  Created by 云中江树",
+   "name": "leaked-system-prompts",
+   "full_name": "jujumilk3/leaked-system-prompts",
+   "slug": "jujumilk3-leaked-system-prompts",
+   "url": "https://github.com/jujumilk3/leaked-system-prompts",
+   "owner": "jujumilk3",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/41659814?v=4",
+   "stars": 15052,
+   "forks": 2101,
+   "open_issues": 42,
+   "language": "",
+   "license": "",
+   "pushed_at": "2026-09-23T04:54:55Z",
+   "created_at": "2023-05-16T02:09:06Z",
+   "description": "Collection of leaked system prompts",
    "topics": [
-    "chatgpt",
-    "claude",
-    "deeplearning",
-    "doubao",
-    "framework",
-    "gemini",
-    "gpt-4",
-    "gpt3-prompts",
-    "langgpt",
-    "meta-prompting",
-    "prompt",
-    "prompt-engineering",
-    "qwen",
-    "structured-prompts"
+    "ai",
+    "document",
+    "llm",
+    "prompt"
    ],
-   "category": "Frameworks",
-   "momentum": 57,
-   "rank": 70
+   "category": "System Prompts",
+   "momentum": 59,
+   "rank": 71
   },
   {
    "name": "higgsfield-ai-prompt-skill",
@@ -2335,7 +2378,7 @@
    "owner": "OSideMedia",
    "owner_avatar": "https://avatars.githubusercontent.com/u/261988918?v=4",
    "stars": 974,
-   "forks": 188,
+   "forks": 189,
    "open_issues": 0,
    "language": "Python",
    "license": "MIT",
@@ -2366,7 +2409,7 @@
    ],
    "category": "Frameworks",
    "momentum": 57,
-   "rank": 71
+   "rank": 72
   },
   {
    "name": "sammo",
@@ -2390,7 +2433,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 57,
-   "rank": 72
+   "rank": 73
   },
   {
    "name": "awesome-seedance-2.5-prompts-skills",
@@ -2404,7 +2447,7 @@
    "open_issues": 5,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-19T03:23:05Z",
+   "pushed_at": "2026-12-20T03:25:53Z",
    "created_at": "2026-06-15T09:36:15Z",
    "description": "100+ curated Seedance 2.5 prompts with real video previews, plus an installable Agent Skill that optimizes prompts, creates storyboards, and generates videos via Seedance models.",
    "topics": [
@@ -2427,7 +2470,42 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 57,
-   "rank": 73
+   "rank": 74
+  },
+  {
+   "name": "LangGPT",
+   "full_name": "langgptai/LangGPT",
+   "slug": "langgptai-langgpt",
+   "url": "https://github.com/langgptai/LangGPT",
+   "owner": "langgptai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/165652569?v=4",
+   "stars": 12802,
+   "forks": 960,
+   "open_issues": 0,
+   "language": "Jupyter Notebook",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-09-11T02:11:09Z",
+   "created_at": "2023-05-06T13:49:43Z",
+   "description": "LangGPT: Empowering everyone to become a prompt expert! 🚀  📌 结构化提示词（Structured Prompt）提出者 📌 元提示词（Meta-Prompt）发起者   📌 最流行的提示词落地范式 | Language of GPT  The pioneering framework for structured & meta-prompt design 10,000+ ⭐ | Battle-tested by thousands of users worldwide  Created by 云中江树",
+   "topics": [
+    "chatgpt",
+    "claude",
+    "deeplearning",
+    "doubao",
+    "framework",
+    "gemini",
+    "gpt-4",
+    "gpt3-prompts",
+    "langgpt",
+    "meta-prompting",
+    "prompt",
+    "prompt-engineering",
+    "qwen",
+    "structured-prompts"
+   ],
+   "category": "Frameworks",
+   "momentum": 56,
+   "rank": 75
   },
   {
    "name": "agentdescent",
@@ -2462,7 +2540,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 56,
-   "rank": 74
+   "rank": 76
   },
   {
    "name": "mcp-image",
@@ -2471,7 +2549,7 @@
    "url": "https://github.com/shinpr/mcp-image",
    "owner": "shinpr",
    "owner_avatar": "https://avatars.githubusercontent.com/u/52246947?v=4",
-   "stars": 213,
+   "stars": 214,
    "forks": 50,
    "open_issues": 3,
    "language": "TypeScript",
@@ -2500,7 +2578,29 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 56,
-   "rank": 75
+   "rank": 77
+  },
+  {
+   "name": "ComfyUI_PromptManager",
+   "full_name": "ComfyAssets/ComfyUI_PromptManager",
+   "slug": "comfyassets-comfyui-promptmanager",
+   "url": "https://github.com/ComfyAssets/ComfyUI_PromptManager",
+   "owner": "ComfyAssets",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/213204677?v=4",
+   "stars": 195,
+   "forks": 23,
+   "open_issues": 6,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-20T14:02:17Z",
+   "created_at": "2025-05-24T15:04:09Z",
+   "description": "Professional prompt management system for ComfyUI with advanced search, tagging, star ratings, and integrated image galleries. Features modern UI with light/dark modes, bulk operations, and dashboard analytics. Transform your prompt collection into an organized, searchable library.",
+   "topics": [
+    "comfyui-custom-node"
+   ],
+   "category": "Image & Multimodal",
+   "momentum": 56,
+   "rank": 78
   },
   {
    "name": "yao-open-prompts",
@@ -2509,8 +2609,8 @@
    "url": "https://github.com/yaojingang/yao-open-prompts",
    "owner": "yaojingang",
    "owner_avatar": "https://avatars.githubusercontent.com/u/266242792?v=4",
-   "stars": 3015,
-   "forks": 485,
+   "stars": 3016,
+   "forks": 486,
    "open_issues": 1,
    "language": "Python",
    "license": "NOASSERTION",
@@ -2526,29 +2626,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 55,
-   "rank": 76
-  },
-  {
-   "name": "ComfyUI_PromptManager",
-   "full_name": "ComfyAssets/ComfyUI_PromptManager",
-   "slug": "comfyassets-comfyui-promptmanager",
-   "url": "https://github.com/ComfyAssets/ComfyUI_PromptManager",
-   "owner": "ComfyAssets",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/213204677?v=4",
-   "stars": 194,
-   "forks": 23,
-   "open_issues": 6,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-17T12:36:20Z",
-   "created_at": "2025-05-24T15:04:09Z",
-   "description": "Professional prompt management system for ComfyUI with advanced search, tagging, star ratings, and integrated image galleries. Features modern UI with light/dark modes, bulk operations, and dashboard analytics. Transform your prompt collection into an organized, searchable library.",
-   "topics": [
-    "comfyui-custom-node"
-   ],
-   "category": "Image & Multimodal",
-   "momentum": 55,
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "CoolPrompt",
@@ -2583,7 +2661,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 54,
-   "rank": 78
+   "rank": 80
   },
   {
    "name": "ainativelang",
@@ -2624,7 +2702,7 @@
    ],
    "category": "Frameworks",
    "momentum": 53,
-   "rank": 79
+   "rank": 81
   },
   {
    "name": "image-prompt-library",
@@ -2662,7 +2740,7 @@
    ],
    "category": "Image & Multimodal",
    "momentum": 53,
-   "rank": 80
+   "rank": 82
   },
   {
    "name": "OrcaPromptVault",
@@ -2703,7 +2781,7 @@
    ],
    "category": "System Prompts",
    "momentum": 52,
-   "rank": 81
+   "rank": 83
   },
   {
    "name": "Prompt-Engineering-Guide",
@@ -2712,7 +2790,7 @@
    "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
    "owner": "dair-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/30384625?v=4",
-   "stars": 80920,
+   "stars": 80936,
    "forks": 8841,
    "open_issues": 301,
    "language": "MDX",
@@ -2735,7 +2813,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 51,
-   "rank": 82
+   "rank": 84
   },
   {
    "name": "wonderful-prompts",
@@ -2744,7 +2822,7 @@
    "url": "https://github.com/langgptai/wonderful-prompts",
    "owner": "langgptai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/165652569?v=4",
-   "stars": 6398,
+   "stars": 6399,
    "forks": 541,
    "open_issues": 0,
    "language": "",
@@ -2764,45 +2842,8 @@
     "prompts"
    ],
    "category": "Prompt Packs",
-   "momentum": 51,
-   "rank": 83
-  },
-  {
-   "name": "awesome-nanobananapro-prompts",
-   "full_name": "xianyu110/awesome-nanobananapro-prompts",
-   "slug": "xianyu110-awesome-nanobananapro-prompts",
-   "url": "https://github.com/xianyu110/awesome-nanobananapro-prompts",
-   "owner": "xianyu110",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/53889513?v=4",
-   "stars": 823,
-   "forks": 97,
-   "open_issues": 0,
-   "language": "HTML",
-   "license": "MIT",
-   "pushed_at": "2026-10-06T06:02:21Z",
-   "created_at": "2025-11-21T10:07:56Z",
-   "description": "Nano Banana Pro (Gemini 3 Pro Image) 全网最全提示词 908+ 案例，附效果图与在线图库 | Best Nano Banana Pro prompts with images",
-   "topics": [
-    "ai-image",
-    "ai-image-generation",
-    "awesome",
-    "awesome-list",
-    "gemini",
-    "gemini-3",
-    "gemini-3-pro-image",
-    "gpt-image-2",
-    "image-generation",
-    "nano-banana",
-    "nano-banana-pro",
-    "nanobanana",
-    "nanobananapro",
-    "prompt-engineering",
-    "prompts",
-    "text-to-image"
-   ],
-   "category": "Image & Multimodal",
-   "momentum": 49,
-   "rank": 84
+   "momentum": 50,
+   "rank": 85
   },
   {
    "name": "awesome-gpt-image-2-API-Prompts",
@@ -2841,9 +2882,9 @@
     "text-to-image",
     "visual-ai"
    ],
-   "category": "Image & Multimodal",
+   "category": "System Prompts",
    "momentum": 48,
-   "rank": 85
+   "rank": 86
   },
   {
    "name": "Awesome-LLM-Prompt-Optimization",
@@ -2852,7 +2893,7 @@
    "url": "https://github.com/jxzhangjhu/Awesome-LLM-Prompt-Optimization",
    "owner": "jxzhangjhu",
    "owner_avatar": "https://avatars.githubusercontent.com/u/19910910?v=4",
-   "stars": 421,
+   "stars": 420,
    "forks": 23,
    "open_issues": 3,
    "language": "",
@@ -2874,7 +2915,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 48,
-   "rank": 86
+   "rank": 87
   },
   {
    "name": "12-factor-agents",
@@ -2883,7 +2924,7 @@
    "url": "https://github.com/humanlayer/12-factor-agents",
    "owner": "humanlayer",
    "owner_avatar": "https://avatars.githubusercontent.com/u/177409041?v=4",
-   "stars": 27751,
+   "stars": 27755,
    "forks": 2089,
    "open_issues": 29,
    "language": "TypeScript",
@@ -2906,7 +2947,7 @@
    ],
    "category": "Frameworks",
    "momentum": 46,
-   "rank": 87
+   "rank": 88
   },
   {
    "name": "capsule-memory",
@@ -2915,7 +2956,7 @@
    "url": "https://github.com/unicity-aos/capsule-memory",
    "owner": "unicity-aos",
    "owner_avatar": "https://avatars.githubusercontent.com/u/261740341?v=4",
-   "stars": 7905,
+   "stars": 7906,
    "forks": 20,
    "open_issues": 2,
    "language": "Rust",
@@ -2926,7 +2967,7 @@
    "topics": [],
    "category": "System Prompts",
    "momentum": 43,
-   "rank": 88
+   "rank": 89
   },
   {
    "name": "capsule-identity",
@@ -2935,7 +2976,7 @@
    "url": "https://github.com/unicity-aos/capsule-identity",
    "owner": "unicity-aos",
    "owner_avatar": "https://avatars.githubusercontent.com/u/261740341?v=4",
-   "stars": 7873,
+   "stars": 7874,
    "forks": 19,
    "open_issues": 1,
    "language": "Rust",
@@ -2946,7 +2987,7 @@
    "topics": [],
    "category": "System Prompts",
    "momentum": 42,
-   "rank": 89
+   "rank": 90
   },
   {
    "name": "BlackFriday-GPTs-Prompts",
@@ -2955,8 +2996,8 @@
    "url": "https://github.com/friuns2/BlackFriday-GPTs-Prompts",
    "owner": "friuns2",
    "owner_avatar": "https://avatars.githubusercontent.com/u/16543239?v=4",
-   "stars": 9980,
-   "forks": 1399,
+   "stars": 9981,
+   "forks": 1398,
    "open_issues": 222,
    "language": "",
    "license": "MIT",
@@ -2987,7 +3028,7 @@
    ],
    "category": "Collections",
    "momentum": 41,
-   "rank": 90
+   "rank": 91
   },
   {
    "name": "Context-Engineering",
@@ -2996,7 +3037,7 @@
    "url": "https://github.com/jasontang-ai/Context-Engineering",
    "owner": "jasontang-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/208424706?v=4",
-   "stars": 9337,
+   "stars": 9339,
    "forks": 1029,
    "open_issues": 3,
    "language": "Python",
@@ -3007,7 +3048,7 @@
    "topics": [],
    "category": "Optimization & Tooling",
    "momentum": 41,
-   "rank": 91
+   "rank": 92
   },
   {
    "name": "prompts",
@@ -3016,8 +3057,8 @@
    "url": "https://github.com/terkelg/prompts",
    "owner": "terkelg",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2302254?v=4",
-   "stars": 9306,
-   "forks": 323,
+   "stars": 9307,
+   "forks": 324,
    "open_issues": 154,
    "language": "JavaScript",
    "license": "MIT",
@@ -3036,7 +3077,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 41,
-   "rank": 92
+   "rank": 93
   },
   {
    "name": "awesome-gpt4o-images",
@@ -3045,8 +3086,8 @@
    "url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
    "owner": "jamez-bondos",
    "owner_avatar": "https://avatars.githubusercontent.com/u/202651917?v=4",
-   "stars": 8188,
-   "forks": 1794,
+   "stars": 8190,
+   "forks": 1793,
    "open_issues": 9,
    "language": "JavaScript",
    "license": "NOASSERTION",
@@ -3072,7 +3113,7 @@
    ],
    "category": "Image & Multimodal",
    "momentum": 40,
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "enquirer",
@@ -3081,8 +3122,8 @@
    "url": "https://github.com/enquirer/enquirer",
    "owner": "enquirer",
    "owner_avatar": "https://avatars.githubusercontent.com/u/21160645?v=4",
-   "stars": 7953,
-   "forks": 295,
+   "stars": 7954,
+   "forks": 294,
    "open_issues": 211,
    "language": "JavaScript",
    "license": "MIT",
@@ -3113,7 +3154,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 40,
-   "rank": 94
+   "rank": 95
   },
   {
    "name": "ps-fuzz",
@@ -3143,7 +3184,7 @@
    ],
    "category": "System Prompts",
    "momentum": 40,
-   "rank": 95
+   "rank": 96
   },
   {
    "name": "dragonclaw",
@@ -3163,7 +3204,7 @@
    "topics": [],
    "category": "Optimization & Tooling",
    "momentum": 40,
-   "rank": 96
+   "rank": 97
   },
   {
    "name": "SuperPrompt",
@@ -3173,7 +3214,7 @@
    "owner": "NeoVertex1",
    "owner_avatar": "https://avatars.githubusercontent.com/u/176629654?v=4",
    "stars": 6422,
-   "forks": 566,
+   "forks": 565,
    "open_issues": 12,
    "language": "",
    "license": "",
@@ -3189,7 +3230,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 39,
-   "rank": 97
+   "rank": 98
   },
   {
    "name": "promptbase",
@@ -3209,7 +3250,7 @@
    "topics": [],
    "category": "Prompt Packs",
    "momentum": 39,
-   "rank": 98
+   "rank": 99
   },
   {
    "name": "OpenPrompt",
@@ -3218,7 +3259,7 @@
    "url": "https://github.com/thunlp/OpenPrompt",
    "owner": "thunlp",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18389035?v=4",
-   "stars": 4917,
+   "stars": 4918,
    "forks": 479,
    "open_issues": 101,
    "language": "Python",
@@ -3246,7 +3287,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 38,
-   "rank": 99
+   "rank": 100
   },
   {
    "name": "awesome-notebookLM-prompts",
@@ -3255,7 +3296,7 @@
    "url": "https://github.com/serenakeyitan/awesome-notebookLM-prompts",
    "owner": "serenakeyitan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/94026305?v=4",
-   "stars": 4864,
+   "stars": 4865,
    "forks": 698,
    "open_issues": 2,
    "language": "",
@@ -3276,7 +3317,7 @@
    ],
    "category": "Collections",
    "momentum": 38,
-   "rank": 100
+   "rank": 101
   },
   {
    "name": "Learn_Prompting",
@@ -3285,7 +3326,7 @@
    "url": "https://github.com/trigaten/Learn_Prompting",
    "owner": "trigaten",
    "owner_avatar": "https://avatars.githubusercontent.com/u/42948753?v=4",
-   "stars": 4752,
+   "stars": 4753,
    "forks": 653,
    "open_issues": 101,
    "language": "MDX",
@@ -3314,7 +3355,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 38,
-   "rank": 101
+   "rank": 102
   },
   {
    "name": "Promptify",
@@ -3355,7 +3396,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 38,
-   "rank": 102
+   "rank": 103
   },
   {
    "name": "jailbreak_llms",
@@ -3364,7 +3405,7 @@
    "url": "https://github.com/verazuo/jailbreak_llms",
    "owner": "verazuo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/16172194?v=4",
-   "stars": 3947,
+   "stars": 3950,
    "forks": 358,
    "open_issues": 3,
    "language": "Jupyter Notebook",
@@ -3381,9 +3422,9 @@
     "llm-security",
     "prompt"
    ],
-   "category": "Prompt Packs",
+   "category": "System Prompts",
    "momentum": 37,
-   "rank": 103
+   "rank": 104
   },
   {
    "name": "discoart",
@@ -3419,7 +3460,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 37,
-   "rank": 104
+   "rank": 105
   },
   {
    "name": "Awesome-LLM-Reasoning",
@@ -3458,7 +3499,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 37,
-   "rank": 105
+   "rank": 106
   },
   {
    "name": "bullet",
@@ -3489,7 +3530,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 37,
-   "rank": 106
+   "rank": 107
   },
   {
    "name": "AgentDock",
@@ -3498,8 +3539,8 @@
    "url": "https://github.com/AgentDock/AgentDock",
    "owner": "AgentDock",
    "owner_avatar": "https://avatars.githubusercontent.com/u/197338832?v=4",
-   "stars": 1788,
-   "forks": 131,
+   "stars": 1789,
+   "forks": 130,
    "open_issues": 3,
    "language": "MDX",
    "license": "MIT",
@@ -3516,7 +3557,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 37,
-   "rank": 107
+   "rank": 108
   },
   {
    "name": "Awesome-Context-Engineering",
@@ -3526,8 +3567,8 @@
    "owner": "Meirtz",
    "owner_avatar": "https://avatars.githubusercontent.com/u/5152668?v=4",
    "stars": 3354,
-   "forks": 311,
-   "open_issues": 93,
+   "forks": 312,
+   "open_issues": 94,
    "language": "",
    "license": "MIT",
    "pushed_at": "2026-05-28T05:40:26Z",
@@ -3545,7 +3586,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 36,
-   "rank": 108
+   "rank": 109
   },
   {
    "name": "Awesome-ChatGPT-prompts-ZH_CN",
@@ -3554,7 +3595,7 @@
    "url": "https://github.com/L1Xu4n/Awesome-ChatGPT-prompts-ZH_CN",
    "owner": "L1Xu4n",
    "owner_avatar": "https://avatars.githubusercontent.com/u/106089276?v=4",
-   "stars": 3217,
+   "stars": 3218,
    "forks": 163,
    "open_issues": 10,
    "language": "",
@@ -3575,7 +3616,7 @@
    ],
    "category": "Collections",
    "momentum": 36,
-   "rank": 109
+   "rank": 110
   },
   {
    "name": "prompttools",
@@ -3603,9 +3644,9 @@
     "python",
     "vector-search"
    ],
-   "category": "Prompt Packs",
+   "category": "System Prompts",
    "momentum": 36,
-   "rank": 110
+   "rank": 111
   },
   {
    "name": "gpt-repository-loader",
@@ -3625,7 +3666,7 @@
    "topics": [],
    "category": "Prompt Packs",
    "momentum": 36,
-   "rank": 111
+   "rank": 112
   },
   {
    "name": "claude-fable-5-system-prompt-clean",
@@ -3645,7 +3686,7 @@
    "topics": [],
    "category": "System Prompts",
    "momentum": 36,
-   "rank": 112
+   "rank": 113
   },
   {
    "name": "unlocking-the-power-of-llms",
@@ -3654,7 +3695,7 @@
    "url": "https://github.com/howl-anderson/unlocking-the-power-of-llms",
    "owner": "howl-anderson",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1263428?v=4",
-   "stars": 2459,
+   "stars": 2460,
    "forks": 155,
    "open_issues": 2,
    "language": "Shell",
@@ -3673,9 +3714,9 @@
     "prompts",
     "prompts-cn"
    ],
-   "category": "Prompt Packs",
+   "category": "System Prompts",
    "momentum": 35,
-   "rank": 113
+   "rank": 114
   },
   {
    "name": "click-prompt",
@@ -3702,7 +3743,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 35,
-   "rank": 114
+   "rank": 115
   },
   {
    "name": "ChatGPT-Free-Prompt-List",
@@ -3729,7 +3770,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 35,
-   "rank": 115
+   "rank": 116
   },
   {
    "name": "dev-chatgpt-prompts",
@@ -3758,7 +3799,7 @@
    ],
    "category": "Collections",
    "momentum": 35,
-   "rank": 116
+   "rank": 117
   },
   {
    "name": "YiVal",
@@ -3798,7 +3839,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 34,
-   "rank": 117
+   "rank": 118
   },
   {
    "name": "ChatGPT-Prompt-Engineering-for-Developers-in-Chinese",
@@ -3807,7 +3848,7 @@
    "url": "https://github.com/GitHubDaily/ChatGPT-Prompt-Engineering-for-Developers-in-Chinese",
    "owner": "GitHubDaily",
    "owner_avatar": "https://avatars.githubusercontent.com/u/46262515?v=4",
-   "stars": 2129,
+   "stars": 2130,
    "forks": 256,
    "open_issues": 1,
    "language": "Jupyter Notebook",
@@ -3824,7 +3865,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 34,
-   "rank": 118
+   "rank": 119
   },
   {
    "name": "P-tuning-v2",
@@ -3834,7 +3875,7 @@
    "owner": "THUDM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/48590610?v=4",
    "stars": 2079,
-   "forks": 210,
+   "forks": 211,
    "open_issues": 35,
    "language": "Python",
    "license": "Apache-2.0",
@@ -3848,9 +3889,9 @@
     "pretrained-language-model",
     "prompt-tuning"
    ],
-   "category": "System Prompts",
+   "category": "Optimization & Tooling",
    "momentum": 34,
-   "rank": 119
+   "rank": 120
   },
   {
    "name": "taches-cc-resources",
@@ -3860,7 +3901,7 @@
    "owner": "glittercowboy",
    "owner_avatar": "https://avatars.githubusercontent.com/u/186001655?v=4",
    "stars": 1987,
-   "forks": 391,
+   "forks": 390,
    "open_issues": 15,
    "language": "TypeScript",
    "license": "MIT",
@@ -3878,7 +3919,7 @@
    ],
    "category": "Collections",
    "momentum": 34,
-   "rank": 120
+   "rank": 121
   },
   {
    "name": "talk-normal",
@@ -3887,8 +3928,8 @@
    "url": "https://github.com/hexiecs/talk-normal",
    "owner": "hexiecs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/12725406?v=4",
-   "stars": 1900,
-   "forks": 68,
+   "stars": 1899,
+   "forks": 67,
    "open_issues": 3,
    "language": "Shell",
    "license": "MIT",
@@ -3898,7 +3939,7 @@
    "topics": [],
    "category": "System Prompts",
    "momentum": 34,
-   "rank": 121
+   "rank": 122
   },
   {
    "name": "awesome-ai-art-image-synthesis",
@@ -3920,7 +3961,7 @@
    ],
    "category": "Image & Multimodal",
    "momentum": 34,
-   "rank": 122
+   "rank": 123
   },
   {
    "name": "awesome-gpt-prompt-engineering",
@@ -3960,7 +4001,7 @@
    ],
    "category": "Collections",
    "momentum": 33,
-   "rank": 123
+   "rank": 124
   },
   {
    "name": "rebuff",
@@ -3987,7 +4028,7 @@
    ],
    "category": "Prompt Packs",
    "momentum": 33,
-   "rank": 124
+   "rank": 125
   },
   {
    "name": "Prompt-Engineering-Guide-Chinese",
@@ -4012,7 +4053,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 33,
-   "rank": 125
+   "rank": 126
   },
   {
    "name": "promptoftheyear",
@@ -4036,7 +4077,7 @@
    ],
    "category": "Collections",
    "momentum": 33,
-   "rank": 126
+   "rank": 127
   },
   {
    "name": "Get-Things-Done-with-Prompt-Engineering-and-LangChain",
@@ -4069,7 +4110,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 32,
-   "rank": 127
+   "rank": 128
   },
   {
    "name": "claude-code-prompts",
@@ -4078,7 +4119,7 @@
    "url": "https://github.com/repowise-dev/claude-code-prompts",
    "owner": "repowise-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/271941743?v=4",
-   "stars": 1250,
+   "stars": 1251,
    "forks": 390,
    "open_issues": 1,
    "language": "",
@@ -4104,7 +4145,7 @@
    ],
    "category": "System Prompts",
    "momentum": 32,
-   "rank": 128
+   "rank": 129
   },
   {
    "name": "Safety-Prompts",
@@ -4133,7 +4174,7 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 32,
-   "rank": 129
+   "rank": 130
   },
   {
    "name": "Awesome-GPTs",
@@ -4159,7 +4200,7 @@
    ],
    "category": "System Prompts",
    "momentum": 32,
-   "rank": 130
+   "rank": 131
   },
   {
    "name": "Prompt-Engineering-Guide-zh-CN",
@@ -4168,7 +4209,7 @@
    "url": "https://github.com/yunwei37/Prompt-Engineering-Guide-zh-CN",
    "owner": "yunwei37",
    "owner_avatar": "https://avatars.githubusercontent.com/u/34985212?v=4",
-   "stars": 1125,
+   "stars": 1124,
    "forks": 106,
    "open_issues": 6,
    "language": "MDX",
@@ -4186,7 +4227,7 @@
    ],
    "category": "Guides & Courses",
    "momentum": 31,
-   "rank": 131
+   "rank": 132
   },
   {
    "name": "prompt-ops",
@@ -4206,7 +4247,7 @@
    "topics": [],
    "category": "Optimization & Tooling",
    "momentum": 31,
-   "rank": 132
+   "rank": 133
   },
   {
    "name": "Awesome_Prompting_Papers_in_Computer_Vision",
@@ -4234,36 +4275,6 @@
    ],
    "category": "Optimization & Tooling",
    "momentum": 31,
-   "rank": 133
-  },
-  {
-   "name": "awesome-gemini-ai",
-   "full_name": "ZeroLu/awesome-gemini-ai",
-   "slug": "zerolu-awesome-gemini-ai",
-   "url": "https://github.com/ZeroLu/awesome-gemini-ai",
-   "owner": "ZeroLu",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/7347148?v=4",
-   "stars": 812,
-   "forks": 85,
-   "open_issues": 7,
-   "language": "",
-   "license": "",
-   "pushed_at": "2025-11-26T03:57:28Z",
-   "created_at": "2025-11-20T07:14:07Z",
-   "description": "The ultimate collection of Awesome Gemini Prompts, use cases, and examples. Curated from X (Twitter), Reddit, and top prompt engineers. Includes prompts for coding, agents, design, and productivity using Google Gemini 1.5 Pro and Ultra.",
-   "topics": [
-    "best-prompts",
-    "gemini",
-    "gemini-ai",
-    "gemini-prompts",
-    "gemini3",
-    "gemini3-pro",
-    "gemini3pro",
-    "prompt-engineering",
-    "prompt-generator"
-   ],
-   "category": "Collections",
-   "momentum": 30,
    "rank": 134
   },
   {
